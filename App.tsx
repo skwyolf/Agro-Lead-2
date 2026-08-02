@@ -28,7 +28,7 @@ const LOCATION_DATA: LocationHierarchy = {
   },
   "Niemcy": {
     "Baden-Württemberg": ["Stuttgart", "Mannheim", "Karlsruhe", "Freiburg", "Heidelberg", "Heilbronn", "Ulm", "Pforzheim", "Alb-Donau-Kreis", "Biberach", "Böblingen", "Bodenseekreis", "Breisgau-Hochschwarzwald", "Calw", "Emmendingen", "Enzkreis", "Esslingen", "Freudenstadt", "Göppingen", "Heidenheim", "Hohenlohekreis", "Konstanz", "Lörrach", "Ludwigsburg", "Main-Tauber-Kreis", "Neckar-Odenwald-Kreis", "Ortenaukreis", "Ostalbkreis", "Rastatt", "Ravensburg", "Rems-Murr-Kreis", "Reutlingen", "Rhein-Neckar-Kreis", "Rottweil", "Schwäbisch Hall", "Sigmaringen", "Tübingen", "Tuttlingen", "Waldshut", "Zollernalbkreis"],
-    "Bayern": ["München", "Nürnberg", "Augsburg", "Regensburg", "Ingolstadt", "Fürth", "Würzburg", "Erlangen", "Bamberg", "Bayreuth", "Landshut", "Passau", "Aichach-Friedberg", "Altötting", "Amberg-Sulzbach", "Ansbach", "Aschaffenburg", "Bad Kissingen", "Bad Tölz-Wolfratshausen", "Berchtesgadener Land", "Cham", "Coburg", "Dachau", "Deggendorf", "Dillingen a.d. Donau", "Dingolfing-Landau", "Donau-Ries", "Ebersberg", "Eichstätt", "Erding", "Forchheim", "Freising", "Freyung-Grafenau", "Fürstenfeldbruck", "Garmisch-Partenkirchen", "Günzburg", "Haßberge", "Hof", "Kelheim", "Kitzingen", "Kronach", "Kulmbach", "Landsberg am Lech", "Lichtenfels", "Lindau", "Main-Spessart", "Miesbach", "Miltenberg", "Mühldorf a. Inn", "Neu-Ulm", "Neuburg-Schrobenhausen", "Neumarkt i.d. OPf.", "Neustadt a.d. Aisch-Bad Windsheim", "Neustadt a.d. Waldnaab", "Nürnberger Land", "Oberallgäu", "Ostallgäu", "Pfaffenhofen a.d. Ilm", "Regen", "Rhön-Grabfeld", "Rosenheim", "Roth", "Rottal-Inn", "Schwandorf", "Schweinfurt", "Starnberg", "Straubing-Bogen", "Tirschenreuth", "Traunstein", "Unterallgäu", "Weißenburg-Gunzenhausen", "Wunsiedel i. Fichtelgebirge", "Würzburg"],
+    "Bayern": ["München", "Nürnberg", "Augsburg", "Regensburg", "Ingolstadt", "Fürth", "Würzburg", "Erlangen", "Bamberg", "Bayreuth", "Landshut", "Passau", "Aichach-Friedberg", "Altötting", "Amberg-Sulzbach", "Ansbach", "Aschaffenburg", "Bad Kissingen", "Bad Tölz-Wolfratshausen", "Berchtesgadener Land", "Cham", "Coburg", "Dachau", "Deggendorf", "Dillingen a.d. Donau", "Dingolfing-Landau", "Donau-Ries", "Ebersberg", "Eichstätt", "Erding", "Forchheim", "Freising", "Freyung-Grafenau", "Fürstenfeldbruck", "Garmisch-Partenkirchen", "Günzburg", "Haßberge", "Hof", "Kelheim", "Kitzingen", "Kronach", "Kulmbach", "Landsberg am Lech", "Lichtenfels", "Lindau", "Main-Spessart", "Miesbach", "Miltenberg", "Mühldorf a. Inn", "Neu-Ulm", "Neuburg-Schrobenhausen", "Neumarkt i.d. OPf.", "Neustadt a.d. Aisch-Bad Windsheim", "Neustadt a.d. Waldnaab", "Nürnberger Land", "Oberallgäu", "Ostallgäu", "Pfaffenhofen a.d. Ilm", "Regen", "Rhön-Grabfeld", "Rosenheim", "Roth", "Rottal-Inn", "Schwandorf", "Schweinfurt", "Starnberg", "Straubing-Bogen", "Tirschenreuth", "Traunstein", "Unterallgäu", "Weißenburg-Gunzenhausen", "Wunsiedel i. Fichtelgebirge"],
     "Berlin": ["Berlin (Stadtstaat)", "Mitte", "Friedrichshain-Kreuzberg", "Pankow", "Charlottenburg-Wilmersdorf", "Spandau", "Steglitz-Zehlendorf", "Tempelhof-Schöneberg", "Neukölln", "Treptow-Köpenick", "Marzahn-Hellersdorf", "Lichtenberg", "Reinickendorf"],
     "Brandenburg": ["Potsdam", "Cottbus", "Brandenburg an der Havel", "Frankfurt (Oder)", "Barnim", "Dahme-Spreewald", "Elbe-Elster", "Havelland", "Märkisch-Oderland", "Oberhavel", "Oberspreewald-Lausitz", "Oder-Spree", "Ostprignitz-Ruppin", "Potsdam-Mittelmark", "Prignitz", "Spree-Neiße", "Teltow-Fläming", "Uckermark"],
     "Bremen": ["Bremen (Stadt)", "Bremerhaven"],
@@ -82,7 +82,7 @@ const LOCATION_DATA: LocationHierarchy = {
     "Oberösterreich": ["Linz", "Steyr", "Wels", "Braunau am Inn", "Eferding", "Freistadt", "Gmunden", "Grieskirchen", "Kirchdorf an der Krems", "Linz-Land", "Perg", "Ried im Innkreis", "Rohrbach", "Schärding", "Steyr-Land", "Urfahr-Umgebung", "Vöcklabruck", "Wels-Land"],
     "Salzburg": ["Salzburg", "Hallein", "Salzburg-Umgebung", "St. Johann im Pongau", "Tamsweg", "Zell am See"],
     "Steiermark": ["Graz", "Deutschlandsberg", "Graz-Umgebung", "Hartberg-Fürstenfeld", "Leibnitz", "Leoben", "Liezen", "Murau", "Murtal", "Südoststeiermark", "Voitsberg", "Weiz"],
-    "Tirol": ["Innsbruck", "Imst", "Innsbruck-Land", "Kitzbühel", "Kitzbühel", "Kufstein", "Landeck", "Lienz", "Reutte", "Schwaz"],
+    "Tirol": ["Innsbruck", "Imst", "Innsbruck-Land", "Kitzbühel", "Kufstein", "Landeck", "Lienz", "Reutte", "Schwaz"],
     "Vorarlberg": ["Bregenz", "Dornbirn", "Feldkirch", "Bludenz"],
     "Wien": ["Wien (Stadtbezirke 1-23)"]
   },
@@ -258,7 +258,8 @@ const App: React.FC = () => {
   };
 
   const currentDistricts = useMemo(() => {
-    return LOCATION_DATA[country]?.[region] || [];
+    const list = LOCATION_DATA[country]?.[region] || [];
+    return Array.from(new Set(list));
   }, [country, region]);
 
   const selectAllDistricts = () => {

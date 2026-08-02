@@ -41,7 +41,11 @@ export const searchBusinesses = async (
   districts: string[],
   _coords?: LocationCoords
 ): Promise<{ businesses: Business[]; rawText: string }> => {
-  const apiKey = process.env.GOOGLE_PLACES_API_KEY || process.env.API_KEY || process.env.GEMINI_API_KEY || "";
+  const apiKey = (import.meta.env && import.meta.env.VITE_API_KEY) || 
+    (process.env && process.env.VITE_API_KEY) || 
+    process.env.GOOGLE_PLACES_API_KEY || 
+    process.env.API_KEY || 
+    process.env.GEMINI_API_KEY || "";
 
   if (!apiKey) {
     console.error("Brak klucza API.");
@@ -64,7 +68,7 @@ export const searchBusinesses = async (
         method: "POST",
         headers: {
           "Content-Type": "application/json",
-          "X-Goog-Api-Key": apiKey,
+          "X-Goog-Api-Key": (import.meta.env && import.meta.env.VITE_API_KEY) || (process.env && process.env.VITE_API_KEY) || apiKey,
           "X-Goog-FieldMask": "places.displayName,places.formattedAddress,places.nationalPhoneNumber,places.websiteUri,places.rating,places.userRatingCount,places.googleMapsUri"
         },
         body: JSON.stringify({
@@ -165,7 +169,7 @@ Zwróć TYLKO poprawną tablicę JSON, bez żądnego dodatkowego tekstu wprowadz
 
   try {
     const response = await ai.models.generateContent({
-      model: "gemini-2.5-flash",
+      model: "gemini-3.6-flash",
       contents: prompt,
       config: {
         tools: [{ googleSearch: {} }]
